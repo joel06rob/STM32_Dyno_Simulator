@@ -5,6 +5,7 @@
 #include <QSerialPort>
 #include <QDebug>
 #include <QByteArray>
+#include <QLineSeries>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -24,6 +25,8 @@ private:
     Ui::MainWindow *ui;
     QSerialPort *serial;
     QByteArray serialBuffer;
+    QLineSeries *torqueSeries;
+    QLineSeries *bhpSeries;
 
     void readSerialData();
 };
