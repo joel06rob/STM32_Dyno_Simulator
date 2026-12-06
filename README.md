@@ -10,3 +10,7 @@ An embedded automotive dynamometer simulation project using an STM32F446RE micro
 - **Other Components:** Potentiometer, SN65HVD230, OLED Display...
 - **Communication Protocols:** CAN, UART, I2C
 - **Programming Languages:** C, C++, Qt  
+
+
+### Qt Dashboard (WIP)
+<img width="788" height="575" alt="image" src="https://github.com/user-attachments/assets/91507a5c-0ca1-431a-aa54-7e08908fb593" />
